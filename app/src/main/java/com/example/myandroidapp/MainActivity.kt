@@ -9,7 +9,7 @@ import android.appcompat.app.AppCompatActivity
 import kotlin.math.sin
 class MainActivity : AppCompatActivity() {
     private var track: AudioTrack? = null
-    override fun onCreate(SavedInstaceState: Bundle?) {
+    override fun onCreate(SavedInstanceState: Bundle?) {
         super.onCreate(SavedInstanceState)
         val tv = TextView(this).apply {
             text = "нажми на экран для звука"
