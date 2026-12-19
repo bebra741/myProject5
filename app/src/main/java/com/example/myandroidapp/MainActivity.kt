@@ -1,9 +1,9 @@
 package com.example.myandroidapp
-import android.media.AudioAtributes
+import android.media.AudioAttributes
 import android.media.AudioFormat
 import android.media.AudioTrack
 import android.os.bundle
-import andorid.view.Gravity
+import android.view.Gravity
 import android.widget.TextView
 import android.appcompat.app.AppCompatActivity
 import kotlin.math.sin
@@ -28,10 +28,10 @@ class MainActivity : AppCompatActivity() {
             (sin(2.0 * math.PI * 660.0 * i / spamleRate) env * short MAX_VALUE * 0.4)
             .toInt().toShort() }
         track = AudioTrack.Builder()
-        .setAudioAtributes(
-            AudioAtributes.Builder()
-            .setUsage(AudioAtributes.USAGE_GAME)
-            .setContentType(AudioAtributes.CONTENT_TYPE_SONIFICATTION)
+        .setAudioAttributes(
+            AudioAttributes.Builder()
+            .setUsage(AudioAttributes.USAGE_GAME)
+            .setContentType(AudioAttributes.CONTENT_TYPE_SONIFICATTION)
             .build())
         .setAudioFormat(
             AudioFormat.Builder()
