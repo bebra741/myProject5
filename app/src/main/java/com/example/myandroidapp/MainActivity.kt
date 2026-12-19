@@ -2,7 +2,7 @@ package com.example.myandroidapp
 import android.media.AudioAttributes
 import android.media.AudioFormat
 import android.media.AudioTrack
-import android.os.bundle
+import android.os.Bundle
 import android.view.Gravity
 import android.widget.TextView
 import android.appcompat.app.AppCompatActivity
